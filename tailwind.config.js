@@ -1,0 +1,90 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: '#7C3AED',
+          dark: '#630ed4',
+          container: '#7c3aed',
+          fixed: '#eaddff',
+          'fixed-dim': '#d2bbff',
+        },
+        surface: {
+          DEFAULT: '#f9f9ff',
+          dim: '#d3daea',
+          bright: '#f9f9ff',
+          lowest: '#ffffff',
+          low: '#f0f3ff',
+          container: '#e7eefe',
+          high: '#e2e8f8',
+          highest: '#dce2f3',
+          variant: '#dce2f3',
+          tint: '#732ee4',
+        },
+        'on-surface': '#151c27',
+        'on-surface-variant': '#4a4455',
+        outline: '#7b7487',
+        'outline-variant': '#ccc3d8',
+        secondary: {
+          DEFAULT: '#5d5d67',
+          container: '#e3e1ed',
+        },
+        tertiary: {
+          DEFAULT: '#005b3d',
+          container: '#007650',
+        },
+        success: '#10B981',
+        warning: '#F59E0B',
+        'inverse-surface': '#2a313d',
+        'inverse-on-surface': '#ebf1ff',
+        'inverse-primary': '#d2bbff',
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-xl': ['30px', { lineHeight: '38px', fontWeight: '700', letterSpacing: '-0.02em' }],
+        'headline-lg': ['24px', { lineHeight: '32px', fontWeight: '600', letterSpacing: '-0.01em' }],
+        'headline-md': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '500', letterSpacing: '0.05em' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '500' }],
+      },
+      borderRadius: {
+        sm: '0.25rem',
+        DEFAULT: '0.5rem',
+        md: '0.75rem',
+        lg: '1rem',
+        xl: '1.5rem',
+        full: '9999px',
+      },
+      spacing: {
+        xs: '8px',
+        sm: '12px',
+        md: '16px',
+        lg: '24px',
+        xl: '32px',
+      },
+      boxShadow: {
+        card: '0 4px 20px 0 rgba(124, 58, 237, 0.05)',
+        'card-hover': '0 8px 32px 0 rgba(124, 58, 237, 0.12)',
+        sidebar: '4px 0 20px 0 rgba(124, 58, 237, 0.05)',
+      },
+      backdropBlur: {
+        xs: '4px',
+        sm: '8px',
+        DEFAULT: '12px',
+        md: '16px',
+        lg: '20px',
+      },
+    },
+  },
+  plugins: [],
+}
